@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" color="#fff" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <!-- A timeline with brackets over it: the videos and the skippers' clips -->
+  <path d="M3 19H21"/>
+  <path d="M4 15V11H10V15"/>
+  <path d="M12 15V7H20V15"/>
+</svg>
